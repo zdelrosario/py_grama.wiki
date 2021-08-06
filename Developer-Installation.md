@@ -31,3 +31,8 @@ Where ${USERNAME} is your GitHub username.
 
 ## Add to your PYTHONPATH
 
+## Gotcha's!
+
+### Working in Windows
+
+TODO
