@@ -2,6 +2,4 @@
 
 Currently the wiki is under development and will soon house much more useful information.
 
-TODO 
-
 
