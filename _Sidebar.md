@@ -3,3 +3,4 @@
   - [Developer Installation](https://github.com/zdelrosario/py_grama/wiki/Developer-Installation)
   - [Roadmap](https://github.com/zdelrosario/py_grama/wiki/Roadmap)
 - [Using](https://github.com/zdelrosario/py_grama/wiki/Using)
+  - [User Installation](https://github.com/zdelrosario/py_grama/wiki/User-Installation)
