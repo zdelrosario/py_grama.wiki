@@ -2,6 +2,7 @@
 - [Documentation](https://github.com/zdelrosario/py_grama/wiki/Grama-Documentation)
 - [Developing](https://github.com/zdelrosario/py_grama/wiki/Developing)
   - [Developer Installation](https://github.com/zdelrosario/py_grama/wiki/Developer-Installation)
+  - [Contributing to Grama](https://github.com/zdelrosario/py_grama/wiki/Contributing-to-Grama)
   - [Roadmap](https://github.com/zdelrosario/py_grama/wiki/Roadmap)
 - [Using](https://github.com/zdelrosario/py_grama/wiki/Using)
   - [User Installation](https://github.com/zdelrosario/py_grama/wiki/User-Installation)
