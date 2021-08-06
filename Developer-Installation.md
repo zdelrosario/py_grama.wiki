@@ -35,5 +35,4 @@ Adding `py_grama` to your PYTHONPATH will allow for local importing of `py_grama
 ## Gotcha's!
 
 ### Working in Windows
-
-TODO
+If you are running into errors while running Grama in your command line, you may find it helpful to use the [Ubuntu for Windows](https://ubuntu.com/tutorials/ubuntu-on-windows) terminal instead.
