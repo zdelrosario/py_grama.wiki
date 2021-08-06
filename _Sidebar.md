@@ -1,4 +1,5 @@
 - [Home](https://github.com/zdelrosario/py_grama/wiki)
 - [Developing](https://github.com/zdelrosario/py_grama/wiki/Developing)
+  - [Developer Installation](https://github.com/zdelrosario/py_grama/wiki/Developer-Installation)
   - [Roadmap](https://github.com/zdelrosario/py_grama/wiki/Roadmap)
 - [Using](https://github.com/zdelrosario/py_grama/wiki/Using)
